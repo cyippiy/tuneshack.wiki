@@ -1,7 +1,7 @@
 ### Welcome to the TuneShack wiki!
 
 
-# TuneShack
+# TuneShack Proposal
 
 
 
