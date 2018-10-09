@@ -1,5 +1,5 @@
 # MVP List
-
+TuneShack, a BandCamp clone, is a music application that allows users to listen and download songs released from artists.
 1. ###  Hosting on Heroku (0.5 days)
 1. ###  New account creation, login, and guest/demo login (2 days)
     * Users can sign up, sign in, log out
