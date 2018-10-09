@@ -6,7 +6,7 @@
     users: {
       1: {
         id: 1,
-        band_name: "Backstreet Boys",
+        bandName: "Backstreet Boys",
         description: "90s boyband",
         albums: [11, 25]
       }   
@@ -14,7 +14,7 @@
     albums: {
       11: {
         id: 11,
-        artist_id: "3",
+        artistId: "3",
         title: "Group Therapy",
         description: "Who doesn't want to be loved",
         songs: [45, 10, 3]
@@ -23,9 +23,9 @@
     song:{
       23: {
         id: 23,
-        album_id: 42,
+        albumId: 42,
         title: "Friday",
-        track_number: 1
+        trackNumber: 1
       }
     }
   },
@@ -34,10 +34,10 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    album_form: ["Album title cannot be blank"],
+    albumForm: ["Album title cannot be blank"],
   },
   session: {
-    current_user_id: 25
+    currentUserId: 25
   }
 }
 
