@@ -3,7 +3,7 @@
 
 # TuneShack Proposal
 
-
+[TuneShack (placeholder)](will_fill_when_app_gets_hosted)
 
 * [MVP List](https://github.com/cyippiy/tuneshack/wiki/MVP-List)
 * [Schema](https://github.com/cyippiy/tuneshack/wiki/Schema)
