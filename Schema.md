@@ -7,8 +7,8 @@ column name     | data type | details
 `email `        | string    | not null, indexed, unique
 `password_digest`| string   | not null
 `session_token` | string    | not null, indexed, unique
-`band_name`     | string    | default null
-`description`   | text      | default null
+`band_name`     | string    | 
+`description`   | text      | 
 `created_at`    | datatime  | not null
 `updated_at`    | datatime  | not null
 
@@ -22,7 +22,7 @@ column name     | data type | details
   `id `           | integer   | not null, primary key
   `artist_id`     | integer   | not null, foreign key, indexed
   `title`         | string    | not null
-  `description`   | text      | default null
+  `description`   | text      | 
   `created_at`    | datatime  | not null
   `updated_at`    | datatime  | not null
   
