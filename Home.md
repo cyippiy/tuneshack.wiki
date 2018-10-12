@@ -3,7 +3,7 @@
 
 # TuneShack Proposal
 
-[TuneShack (placeholder)](https://tuneshack.herokuapp.com)
+[TuneShack](https://tuneshack.herokuapp.com)
 
 * [MVP List](https://github.com/cyippiy/tuneshack/wiki/MVP-List)
 * [Schema](https://github.com/cyippiy/tuneshack/wiki/Schema)
